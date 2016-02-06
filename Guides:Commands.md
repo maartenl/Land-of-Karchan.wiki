@@ -1,3 +1,3 @@
 Test test
 
-[[Category:Player Guides]]
+[[Category:Guides]]
